@@ -1,0 +1,15 @@
+# IDEA
+.idea/
+*.iml
+
+# Maven
+target/
+
+# Allure
+allure-results/
+allure-report/
+.allure/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
